@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <nav>
+        <a href="/app1/home/">home</a>
+       <a href='{% url "contacts" %}'>contact</a>
+        <a href="/app1/about/">about</a>
+        <a href="/app1/courses/">courses</a>
+    </nav>
+{% comment %}     
+    <h2>course name : {{nm}}</h2>
+    <h2>Duration:{{du}}</h2>
+    <h2>Fees:{{fe}}</h2>
+
+    <h2>Result: {{re}}</h2>
+    {% if re >= 60  %}
+        <h1>Enroll Course 1</h1>
+    {% elif re >= 40 %}
+        <h1>Enroll Course 2</h1>
+    {% else %}
+        <h1>Not Enroll any course</h1>
+    {% endif %} {% endcomment %}
+    {% comment %} <h2>course name : </h2>
+    {% for i in nm  %}
+        <ul>
+            <li>{{i}}</li>
+        </ul>
+    {% endfor %}
+
+    <h2>course fees : </h2>
+    {% for i in fe  %}
+        <ul>
+            <li>{{i}}</li>
+        </ul>
+    {% endfor %} {% endcomment %}
+
+    {% for i,j in data.items %}
+        <h2>{{i}}:{{j}}</h2>
+    {% endfor %}
+    
+</body>
+</html>

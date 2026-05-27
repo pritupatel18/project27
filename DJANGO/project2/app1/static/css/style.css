@@ -1,0 +1,10 @@
+nav{
+    color: blue;
+    background-color: burlywood;
+    height: 50px;
+}
+a{
+    padding-left: 20px;
+    font-size: large;
+    font-weight:bold;
+}
